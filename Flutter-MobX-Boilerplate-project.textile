@@ -1,7 +1,4 @@
-You can delete this file after you done reading.
-Here I am maintaining a different packages for different modules.
-
-That goes below way.
+Project Packaging structure:
 
 - model         :   A package that contains all of your POJOs or Should I say PODOs.:wink:
 
